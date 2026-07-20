@@ -1,0 +1,19 @@
+legal_entity,n_employees,n_features,overall_mae,overall_rmse,overall_r2,overall_mae_pct,fold_mae_std,fold_r2_std,n_folds,mean_salary,median_salary,data_hash,status,error
+Company GBR,56,14.0,2643.362086704799,4344.559630622191,0.2969555799339918,16.325930922020383,1415.4513918244686,1.9733045983700344,5.0,16191.1875,18000.0,f7b3b39a32d2,SUCCESS,
+Company MEX,31,,,,,,,,,,,,FAILED,"EU Fair Pay validation failed — 1 critical error(s):
+  ✗ Target 'AnnualizedTotalCompensation' has 1 non-positive values. All salaries must be > 0."
+Company USA,453,,,,,,,,,,,,FAILED,"EU Fair Pay validation failed — 1 critical error(s):
+  ✗ Target 'AnnualizedTotalCompensation' has 27 non-positive values. All salaries must be > 0."
+Company IND,19,,,,,,,,,,,,SKIPPED,
+Ace USA,10,,,,,,,,,,,,SKIPPED,
+Company DEU,5,,,,,,,,,,,,SKIPPED,
+Ace Australia,2,,,,,,,,,,,,SKIPPED,
+Company USSSA,2,,,,,,,,,,,,SKIPPED,
+Ace Germany,2,,,,,,,,,,,,SKIPPED,
+ADF_Test_Company1,1,,,,,,,,,,,,SKIPPED,
+Company BRA,1,,,,,,,,,,,,SKIPPED,
+Company NZL,1,,,,,,,,,,,,SKIPPED,
+Ace UK,1,,,,,,,,,,,,SKIPPED,
+Company USA2,1,,,,,,,,,,,,SKIPPED,
+Company ITA,1,,,,,,,,,,,,SKIPPED,
+ADF-GER-ENTITY,1,,,,,,,,,,,,SKIPPED,

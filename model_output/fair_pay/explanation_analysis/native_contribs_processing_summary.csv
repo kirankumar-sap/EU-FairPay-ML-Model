@@ -1,0 +1,2 @@
+entity,n_employees,n_worker_cat_groups,compliant_groups,non_compliant_groups,avg_gender_pay_gap,max_gender_pay_gap,status
+Company GBR,56,1,0,1,-14.64,14.64,SUCCESS

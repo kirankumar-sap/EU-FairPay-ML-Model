@@ -1,0 +1,36 @@
+{
+  "feature_names": [
+    "WorkerCategory",
+    "Country",
+    "IsGlobalAssignment",
+    "FTE",
+    "OrganizationalTenureMonths",
+    "IsManagerialEmployee",
+    "IsHiredInYear",
+    "PositionCriticality",
+    "TenureInPositionMonths",
+    "TimeSinceLastPromotionMonths",
+    "PerformanceRating",
+    "PreviousPerformanceRating",
+    "PreviousPerformanceRating2",
+    "PreviousPerformanceRating3"
+  ],
+  "categorical_cols": [
+    "WorkerCategory",
+    "Country",
+    "IsGlobalAssignment",
+    "IsManagerialEmployee",
+    "IsHiredInYear",
+    "PositionCriticality"
+  ],
+  "numerical_cols": [
+    "FTE",
+    "OrganizationalTenureMonths",
+    "TenureInPositionMonths",
+    "TimeSinceLastPromotionMonths",
+    "PerformanceRating",
+    "PreviousPerformanceRating",
+    "PreviousPerformanceRating2",
+    "PreviousPerformanceRating3"
+  ]
+}

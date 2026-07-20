@@ -1,0 +1,15 @@
+legal_entity,feature,importance
+Company GBR,OrganizationalTenureMonths,0.82404804
+Company GBR,IsGlobalAssignment,0.17595197
+Company GBR,Country,0.0
+Company GBR,WorkerCategory,0.0
+Company GBR,FTE,0.0
+Company GBR,IsManagerialEmployee,0.0
+Company GBR,IsHiredInYear,0.0
+Company GBR,PositionCriticality,0.0
+Company GBR,TenureInPositionMonths,0.0
+Company GBR,TimeSinceLastPromotionMonths,0.0
+Company GBR,PerformanceRating,0.0
+Company GBR,PreviousPerformanceRating,0.0
+Company GBR,PreviousPerformanceRating2,0.0
+Company GBR,PreviousPerformanceRating3,0.0

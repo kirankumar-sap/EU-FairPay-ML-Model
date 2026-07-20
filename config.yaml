@@ -1,0 +1,31 @@
+
+# Project configuration
+seed: 42
+
+paths:
+  raw_data: data/raw/input_data.csv
+  processed_dir: data/processed
+  model_dir: models/model_artifacts
+  logs_dir: logs
+  predictions: outputs/predictions/predicted_salary.csv
+  shap_dir: outputs/visualizations/shap
+
+# Columns
+columns:
+  target: salary
+  protected_attribute: gender  # used for basic fairness diagnostics
+  numeric: [age, experience_years]
+  categorical: [gender, education, job_title, location]
+
+# Model hyperparameters (RandomForest as default)
+model:
+  type: RandomForestRegressor
+  params:
+    n_estimators: 200
+    max_depth: null
+    random_state: 42
+
+# Train/test split
+split:
+  test_size: 0.2
+  stratify_by: null  # optional: a column name to stratify by

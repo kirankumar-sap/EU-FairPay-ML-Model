@@ -1,0 +1,26 @@
+{
+  "WorkerCategory": [
+    "Salary Grade 3",
+    "__UNKNOWN__"
+  ],
+  "Country": [
+    "United Kingdom",
+    "__UNKNOWN__"
+  ],
+  "IsGlobalAssignment": [
+    "No",
+    "Yes",
+    "__UNKNOWN__"
+  ],
+  "IsManagerialEmployee": [
+    "No",
+    "__UNKNOWN__"
+  ],
+  "IsHiredInYear": [
+    "No",
+    "__UNKNOWN__"
+  ],
+  "PositionCriticality": [
+    "__UNKNOWN__"
+  ]
+}
